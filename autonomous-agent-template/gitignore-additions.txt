@@ -1,0 +1,4 @@
+# Add these to your project's .gitignore
+.agent-run.log
+.agent-done
+.agent-lock
